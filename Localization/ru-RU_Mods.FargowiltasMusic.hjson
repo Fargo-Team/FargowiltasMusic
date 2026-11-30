@@ -11,7 +11,7 @@ Items: {
 
 	TrojanMusicBox: {
 		DisplayName: Музыкальная шкатулка (Троянская белка)
-		Tooltip: Проигрывает «Nuts And Bolts» от ProduceVGM
+		Tooltip: Проигрывает «Nuts And Bolts (Reinvented)» от ScubaDrivur и ProduceVGM
 	}
 
 	AbominationnP1MusicBox: {
@@ -26,12 +26,12 @@ Items: {
 
 	CoffinMusicBox: {
 		DisplayName: Музыкальная шкатулка (Скверный Саркофаг)
-		Tooltip: Проигрывает «Shifting Sands» от zentaque & Azathoth
+		Tooltip: Проигрывает «Spirited Sands» от ScubaDrivur0
 	}
 
 	SquirrelWorkshopMusicBox: {
-		// DisplayName: Music Box (Squirrel Workshop)
-		// Tooltip: ScubaDrivur 'TBA'
+		DisplayName: Музыкальная шкатулка (Беличья мастерская)
+		Tooltip: Проигрывает «TBA» от ScubaDrivur
 	}
 
 	EridanusMusicBox: {
