@@ -1,12 +1,8 @@
 <Project Sdk="Tomat.Terraria.ModLoader.Sdk/2.1.3">
+
 	<PropertyGroup>
 		<AssemblyName>FargowiltasMusic</AssemblyName>
 		<LangVersion>latest</LangVersion>
 	</PropertyGroup>
-	<ItemGroup>
-	  <EditorConfigFiles Remove="C:\Users\Hayde\Documents\My Games\Terraria\tModLoader\ModSources\FargowiltasMusic\.editorconfig" />
-	</ItemGroup>
-	<ItemGroup>
-	  <None Include="C:\Users\Hayde\Documents\My Games\Terraria\tModLoader\ModSources\FargowiltasMusic\.editorconfig" />
-	</ItemGroup>
+
 </Project>
