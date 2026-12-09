@@ -1,6 +1,8 @@
 <Project Sdk="Tomat.Terraria.ModLoader.Sdk/2.1.3">
+
 	<PropertyGroup>
 		<AssemblyName>FargowiltasMusic</AssemblyName>
 		<LangVersion>latest</LangVersion>
 	</PropertyGroup>
+
 </Project>

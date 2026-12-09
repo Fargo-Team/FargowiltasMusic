@@ -11,7 +11,7 @@ Items: {
 
 	TrojanMusicBox: {
 		DisplayName: Music Box (Trojan Squirrel)
-		Tooltip: ScubaDrivur & ProduceVGM 'Nuts And Bolts (Reinvented)'
+		Tooltip: ScubaDrivur & ProduceVGM 'Nuts and Bolts (Reinvented)'
 	}
 
 	AbominationnP1MusicBox: {
@@ -31,7 +31,7 @@ Items: {
 
 	SquirrelWorkshopMusicBox: {
 		DisplayName: Music Box (Squirrel Workshop)
-		Tooltip: ScubaDrivur 'TBA'
+		Tooltip: ScubaDrivur 'Squirrel Workshop Theme'
 	}
 
 	EridanusMusicBox: {
